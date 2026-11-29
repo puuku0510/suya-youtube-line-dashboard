@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-11-29T11:20:11.991Z",
-    "youtubeSnapshotAt": "2026-11-29T11:20:11.991Z",
+    "lastSync": "2026-11-29T22:05:30.356Z",
+    "youtubeSnapshotAt": "2026-11-29T22:05:30.356Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 65,
@@ -16,7 +16,7 @@
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
       "subscribers": 799,
-      "currentViews": 86018,
+      "currentViews": 86083,
       "status": "active"
     },
     {
@@ -52,7 +52,7 @@
       "channel": "yuruyuru",
       "videoId": "6TmZJOA6f1I",
       "title": "【9割が知らない】Claude Codeの便利機能7選",
-      "currentViews": 536,
+      "currentViews": 535,
       "publishedAt": "2026-11-03T11:23:41Z",
       "publishedText": "3週間前",
       "durationSeconds": 1072
@@ -88,7 +88,7 @@
       "channel": "yuruyuru",
       "videoId": "xwBLGwRUkeo",
       "title": "【9割が知らない】Codexの神活用法5選",
-      "currentViews": 289,
+      "currentViews": 290,
       "publishedAt": "2026-10-16T10:00:32Z",
       "publishedText": "1か月前",
       "durationSeconds": 1002
@@ -106,7 +106,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 765,
+      "currentViews": 769,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "1か月前",
       "durationSeconds": 937
@@ -124,7 +124,7 @@
       "channel": "yuruyuru",
       "videoId": "96M_YH3yCRU",
       "title": "【9割が知らない】ChatGPT Images 2.5完全入門",
-      "currentViews": 1930,
+      "currentViews": 1929,
       "publishedAt": "2026-09-20T10:00:13Z",
       "publishedText": "2か月前",
       "durationSeconds": 707
@@ -142,7 +142,7 @@
       "channel": "yuruyuru",
       "videoId": "bSiHTimHr8I",
       "title": "【9割が知らない】Codexの超便利機能7選",
-      "currentViews": 10673,
+      "currentViews": 10675,
       "publishedAt": "2026-09-06T10:33:50Z",
       "publishedText": "2か月前",
       "durationSeconds": 918
@@ -151,7 +151,7 @@
       "channel": "yuruyuru",
       "videoId": "gqkHs7WpeUQ",
       "title": "【意外と知らない】Codexの完全入門徹底解説",
-      "currentViews": 5011,
+      "currentViews": 5012,
       "publishedAt": "2026-08-29T10:00:15Z",
       "publishedText": "3か月前",
       "durationSeconds": 955
@@ -160,7 +160,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37722,
+      "currentViews": 37727,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "3か月前",
       "durationSeconds": 969
@@ -196,7 +196,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 11510,
+      "currentViews": 11562,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "4か月前",
       "durationSeconds": 1237
@@ -205,7 +205,7 @@
       "channel": "yuruyuru",
       "videoId": "0i2ZdKe7PKY",
       "title": "【最新版】AIガチ勢が厳選した、課金すべきAI TOP3 ChatGPTは時代遅れ...？",
-      "currentViews": 1037,
+      "currentViews": 1039,
       "publishedAt": "2026-07-23T10:00:17Z",
       "publishedText": "4か月前",
       "durationSeconds": 901
@@ -314,8 +314,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 202,
-      "activeFriends": 166,
+      "totalFriends": 206,
+      "activeFriends": 169,
       "channels": [
         "yuruyuru"
       ],
@@ -326,8 +326,8 @@
     {
       "id": "line-a0ce3f122eec",
       "name": "直セミナーファネル",
-      "totalFriends": 199,
-      "activeFriends": 145,
+      "totalFriends": 200,
+      "activeFriends": 146,
       "channels": [
         "yuruyuru"
       ],
@@ -3598,6 +3598,24 @@
     },
     {
       "date": "2026-11-29",
+      "channel": "manimani",
+      "subscribers": 2,
+      "views": 9
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "yuruyuru",
+      "subscribers": 799,
+      "views": 86083
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "yukkuri",
+      "subscribers": 546,
+      "views": 7322
+    },
+    {
+      "date": "2026-11-30",
       "channel": "manimani",
       "subscribers": 2,
       "views": 9
@@ -17393,6 +17411,156 @@
       "date": "2026-11-29",
       "videoId": "Oi9KnlR0E5k",
       "views": 367
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "IBgTBNqGZxY",
+      "views": 1045
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "6TmZJOA6f1I",
+      "views": 535
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "lDZIJljbKuo",
+      "views": 589
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "e1wVeHDJnQc",
+      "views": 189
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "xTfmb6-cprs",
+      "views": 261
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "xwBLGwRUkeo",
+      "views": 290
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "aJpIiQz2Edk",
+      "views": 1066
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "LmUq5zCX-EU",
+      "views": 769
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "RSuYWyyB-0U",
+      "views": 3066
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "96M_YH3yCRU",
+      "views": 1929
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "qLw7Xqv4vvM",
+      "views": 2787
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "bSiHTimHr8I",
+      "views": 10675
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "gqkHs7WpeUQ",
+      "views": 5012
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "YjugyzWIZYk",
+      "views": 37727
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "98se0y1flLo",
+      "views": 1536
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "WRjN6UeNtcE",
+      "views": 933
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "68R-bUGBs5s",
+      "views": 45
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "hmjIPVylvlw",
+      "views": 11562
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "0i2ZdKe7PKY",
+      "views": 1039
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "ZcwZhJRDZcA",
+      "views": 3705
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "XB8D06toYZ8",
+      "views": 9
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "1b_qRGocOmU",
+      "views": 3986
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "9z3P90deMBI",
+      "views": 748
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "MZOtIDFBYQY",
+      "views": 620
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "x7Q0qvvmwT8",
+      "views": 1790
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "PkACpVlSvmA",
+      "views": 166
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "nRt-lwDoP_E",
+      "views": 188
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "t8ISg0HYlzA",
+      "views": 695
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "fVrw_p75IXc",
+      "views": 85
+    },
+    {
+      "date": "2026-11-30",
+      "videoId": "Oi9KnlR0E5k",
+      "views": 367
     }
   ],
   "lineHistory": [
@@ -20956,6 +21124,42 @@
     },
     {
       "date": "2026-11-29",
+      "line": "line-2feecc2495f7",
+      "totalFriends": 24,
+      "activeFriends": 21
+    },
+    {
+      "date": "2026-11-30",
+      "line": "line-cdae7ae9a459",
+      "totalFriends": 206,
+      "activeFriends": 169
+    },
+    {
+      "date": "2026-11-30",
+      "line": "line-a0ce3f122eec",
+      "totalFriends": 200,
+      "activeFriends": 146
+    },
+    {
+      "date": "2026-11-30",
+      "line": "line-782007577b68",
+      "totalFriends": 127,
+      "activeFriends": 85
+    },
+    {
+      "date": "2026-11-30",
+      "line": "line-7cd62c8408d4",
+      "totalFriends": 64,
+      "activeFriends": 52
+    },
+    {
+      "date": "2026-11-30",
+      "line": "line-009799457bc7",
+      "totalFriends": 46,
+      "activeFriends": 32
+    },
+    {
+      "date": "2026-11-30",
       "line": "line-2feecc2495f7",
       "totalFriends": 24,
       "activeFriends": 21
