@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-11-29T22:05:30.356Z",
-    "youtubeSnapshotAt": "2026-11-29T22:05:30.356Z",
+    "lastSync": "2026-11-30T12:43:44.195Z",
+    "youtubeSnapshotAt": "2026-11-30T12:43:44.195Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 65,
@@ -15,8 +15,8 @@
       "name": "ゆるAI",
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
-      "subscribers": 799,
-      "currentViews": 86083,
+      "subscribers": 801,
+      "currentViews": 86153,
       "status": "active"
     },
     {
@@ -45,7 +45,7 @@
       "title": "【AIガチ勢がやってる】Codexの便利ワザ7選",
       "currentViews": 1045,
       "publishedAt": "2026-11-09T11:57:24Z",
-      "publishedText": "2週間前",
+      "publishedText": "3週間前",
       "durationSeconds": 830
     },
     {
@@ -70,7 +70,7 @@
       "channel": "yuruyuru",
       "videoId": "e1wVeHDJnQc",
       "title": "【9割がやってる】AIで頭が悪くなる人の使い方トップ5",
-      "currentViews": 189,
+      "currentViews": 188,
       "publishedAt": "2026-10-25T10:00:03Z",
       "publishedText": "1か月前",
       "durationSeconds": 1125
@@ -106,7 +106,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 769,
+      "currentViews": 773,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "1か月前",
       "durationSeconds": 937
@@ -133,7 +133,7 @@
       "channel": "yuruyuru",
       "videoId": "qLw7Xqv4vvM",
       "title": "【徹底解説】初心者でもわかるGPT-6Astra超入門編",
-      "currentViews": 2787,
+      "currentViews": 2786,
       "publishedAt": "2026-09-12T10:00:39Z",
       "publishedText": "2か月前",
       "durationSeconds": 725
@@ -142,7 +142,7 @@
       "channel": "yuruyuru",
       "videoId": "bSiHTimHr8I",
       "title": "【9割が知らない】Codexの超便利機能7選",
-      "currentViews": 10675,
+      "currentViews": 10674,
       "publishedAt": "2026-09-06T10:33:50Z",
       "publishedText": "2か月前",
       "durationSeconds": 918
@@ -151,7 +151,7 @@
       "channel": "yuruyuru",
       "videoId": "gqkHs7WpeUQ",
       "title": "【意外と知らない】Codexの完全入門徹底解説",
-      "currentViews": 5012,
+      "currentViews": 5013,
       "publishedAt": "2026-08-29T10:00:15Z",
       "publishedText": "3か月前",
       "durationSeconds": 955
@@ -160,7 +160,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37727,
+      "currentViews": 37729,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "3か月前",
       "durationSeconds": 969
@@ -196,7 +196,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 11562,
+      "currentViews": 11627,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "4か月前",
       "durationSeconds": 1237
@@ -205,7 +205,7 @@
       "channel": "yuruyuru",
       "videoId": "0i2ZdKe7PKY",
       "title": "【最新版】AIガチ勢が厳選した、課金すべきAI TOP3 ChatGPTは時代遅れ...？",
-      "currentViews": 1039,
+      "currentViews": 1042,
       "publishedAt": "2026-07-23T10:00:17Z",
       "publishedText": "4か月前",
       "durationSeconds": 901
@@ -214,7 +214,7 @@
       "channel": "yuruyuru",
       "videoId": "ZcwZhJRDZcA",
       "title": "【最新版】CodexをAPIコスト7割削減しながら限界まで働かせる方法",
-      "currentViews": 3705,
+      "currentViews": 3704,
       "publishedAt": "2026-07-18T10:00:31Z",
       "publishedText": "4か月前",
       "durationSeconds": 1125
@@ -241,7 +241,7 @@
       "channel": "yuruyuru",
       "videoId": "9z3P90deMBI",
       "title": "【最新版】初心者でもわかるCodexの使い方徹底解説",
-      "currentViews": 748,
+      "currentViews": 747,
       "publishedAt": "2026-07-10T07:32:22Z",
       "publishedText": "4か月前",
       "durationSeconds": 1045
@@ -314,8 +314,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 206,
-      "activeFriends": 169,
+      "totalFriends": 213,
+      "activeFriends": 174,
       "channels": [
         "yuruyuru"
       ],
@@ -3605,8 +3605,8 @@
     {
       "date": "2026-11-30",
       "channel": "yuruyuru",
-      "subscribers": 799,
-      "views": 86083
+      "subscribers": 801,
+      "views": 86153
     },
     {
       "date": "2026-11-30",
@@ -17430,7 +17430,7 @@
     {
       "date": "2026-11-30",
       "videoId": "e1wVeHDJnQc",
-      "views": 189
+      "views": 188
     },
     {
       "date": "2026-11-30",
@@ -17450,7 +17450,7 @@
     {
       "date": "2026-11-30",
       "videoId": "LmUq5zCX-EU",
-      "views": 769
+      "views": 773
     },
     {
       "date": "2026-11-30",
@@ -17465,22 +17465,22 @@
     {
       "date": "2026-11-30",
       "videoId": "qLw7Xqv4vvM",
-      "views": 2787
+      "views": 2786
     },
     {
       "date": "2026-11-30",
       "videoId": "bSiHTimHr8I",
-      "views": 10675
+      "views": 10674
     },
     {
       "date": "2026-11-30",
       "videoId": "gqkHs7WpeUQ",
-      "views": 5012
+      "views": 5013
     },
     {
       "date": "2026-11-30",
       "videoId": "YjugyzWIZYk",
-      "views": 37727
+      "views": 37729
     },
     {
       "date": "2026-11-30",
@@ -17500,17 +17500,17 @@
     {
       "date": "2026-11-30",
       "videoId": "hmjIPVylvlw",
-      "views": 11562
+      "views": 11627
     },
     {
       "date": "2026-11-30",
       "videoId": "0i2ZdKe7PKY",
-      "views": 1039
+      "views": 1042
     },
     {
       "date": "2026-11-30",
       "videoId": "ZcwZhJRDZcA",
-      "views": 3705
+      "views": 3704
     },
     {
       "date": "2026-11-30",
@@ -17525,7 +17525,7 @@
     {
       "date": "2026-11-30",
       "videoId": "9z3P90deMBI",
-      "views": 748
+      "views": 747
     },
     {
       "date": "2026-11-30",
@@ -21131,8 +21131,8 @@
     {
       "date": "2026-11-30",
       "line": "line-cdae7ae9a459",
-      "totalFriends": 206,
-      "activeFriends": 169
+      "totalFriends": 213,
+      "activeFriends": 174
     },
     {
       "date": "2026-11-30",
