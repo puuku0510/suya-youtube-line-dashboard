@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-04T22:22:20.735Z",
-    "youtubeSnapshotAt": "2026-12-04T22:22:20.735Z",
+    "lastSync": "2026-12-05T11:26:36.367Z",
+    "youtubeSnapshotAt": "2026-12-05T11:26:36.367Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 66,
@@ -16,7 +16,7 @@
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
       "subscribers": 805,
-      "currentViews": 86572,
+      "currentViews": 86619,
       "status": "active"
     },
     {
@@ -106,7 +106,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 810,
+      "currentViews": 817,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "2か月前",
       "durationSeconds": 937
@@ -142,9 +142,9 @@
       "channel": "yuruyuru",
       "videoId": "bSiHTimHr8I",
       "title": "【9割が知らない】Codexの超便利機能7選",
-      "currentViews": 10675,
+      "currentViews": 10676,
       "publishedAt": "2026-09-06T10:33:50Z",
-      "publishedText": "2か月前",
+      "publishedText": "3か月前",
       "durationSeconds": 918
     },
     {
@@ -160,7 +160,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37759,
+      "currentViews": 37766,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "3か月前",
       "durationSeconds": 969
@@ -171,7 +171,7 @@
       "title": "【AI業界に激震】Claude Fable5は裏側で一体何が起きたのか？",
       "currentViews": 1536,
       "publishedAt": "2026-08-07T10:00:38Z",
-      "publishedText": "3か月前",
+      "publishedText": "4か月前",
       "durationSeconds": 902
     },
     {
@@ -196,7 +196,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 11943,
+      "currentViews": 11974,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "4か月前",
       "durationSeconds": 1237
@@ -250,7 +250,7 @@
       "channel": "yuruyuru",
       "videoId": "MZOtIDFBYQY",
       "title": "【最新版！】Claude Code完全入門マニュアル",
-      "currentViews": 635,
+      "currentViews": 636,
       "publishedAt": "2026-07-05T10:00:23Z",
       "publishedText": "5か月前",
       "durationSeconds": 1250
@@ -314,8 +314,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 340,
-      "activeFriends": 288,
+      "totalFriends": 344,
+      "activeFriends": 290,
       "channels": [
         "yuruyuru"
       ],
@@ -338,25 +338,25 @@
     {
       "id": "line-782007577b68",
       "name": "ゆるAI",
-      "totalFriends": 127,
-      "activeFriends": 85,
+      "totalFriends": 128,
+      "activeFriends": 86,
       "channels": [
         "yuruyuru"
       ],
       "status": "connected",
-      "youtubeLeads": 123,
+      "youtubeLeads": 124,
       "firstYoutubeLeadDate": "2026-07-06"
     },
     {
       "id": "line-7cd62c8408d4",
       "name": "AI×一人起業【YouTube統合】",
-      "totalFriends": 65,
-      "activeFriends": 53,
+      "totalFriends": 66,
+      "activeFriends": 54,
       "channels": [
         "yuruyuru"
       ],
       "status": "connected",
-      "youtubeLeads": 50,
+      "youtubeLeads": 51,
       "firstYoutubeLeadDate": "2026-07-31"
     },
     {
@@ -1391,6 +1391,20 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "line": "line-a0ce3f122eec",
+      "leads": 1
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "yuruyuru",
+      "videoId": "hmjIPVylvlw",
+      "line": "line-7cd62c8408d4",
+      "leads": 1
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "yuruyuru",
+      "videoId": "9z3P90deMBI",
+      "line": "line-782007577b68",
       "leads": 1
     }
   ],
@@ -3685,7 +3699,7 @@
       "date": "2026-12-05",
       "channel": "yuruyuru",
       "subscribers": 805,
-      "views": 86572
+      "views": 86619
     },
     {
       "date": "2026-12-05",
@@ -18129,7 +18143,7 @@
     {
       "date": "2026-12-05",
       "videoId": "LmUq5zCX-EU",
-      "views": 810
+      "views": 817
     },
     {
       "date": "2026-12-05",
@@ -18149,7 +18163,7 @@
     {
       "date": "2026-12-05",
       "videoId": "bSiHTimHr8I",
-      "views": 10675
+      "views": 10676
     },
     {
       "date": "2026-12-05",
@@ -18159,7 +18173,7 @@
     {
       "date": "2026-12-05",
       "videoId": "YjugyzWIZYk",
-      "views": 37759
+      "views": 37766
     },
     {
       "date": "2026-12-05",
@@ -18179,7 +18193,7 @@
     {
       "date": "2026-12-05",
       "videoId": "hmjIPVylvlw",
-      "views": 11943
+      "views": 11974
     },
     {
       "date": "2026-12-05",
@@ -18209,7 +18223,7 @@
     {
       "date": "2026-12-05",
       "videoId": "MZOtIDFBYQY",
-      "views": 635
+      "views": 636
     },
     {
       "date": "2026-12-05",
@@ -21954,8 +21968,8 @@
     {
       "date": "2026-12-05",
       "line": "line-cdae7ae9a459",
-      "totalFriends": 340,
-      "activeFriends": 288
+      "totalFriends": 344,
+      "activeFriends": 290
     },
     {
       "date": "2026-12-05",
@@ -21966,14 +21980,14 @@
     {
       "date": "2026-12-05",
       "line": "line-782007577b68",
-      "totalFriends": 127,
-      "activeFriends": 85
+      "totalFriends": 128,
+      "activeFriends": 86
     },
     {
       "date": "2026-12-05",
       "line": "line-7cd62c8408d4",
-      "totalFriends": 65,
-      "activeFriends": 53
+      "totalFriends": 66,
+      "activeFriends": 54
     },
     {
       "date": "2026-12-05",
