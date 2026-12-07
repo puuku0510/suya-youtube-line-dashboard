@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-06T22:17:03.283Z",
-    "youtubeSnapshotAt": "2026-12-06T22:17:03.283Z",
+    "lastSync": "2026-12-07T12:28:36.892Z",
+    "youtubeSnapshotAt": "2026-12-07T12:28:36.892Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 67,
@@ -16,7 +16,7 @@
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
       "subscribers": 806,
-      "currentViews": 86796,
+      "currentViews": 86857,
       "status": "active"
     },
     {
@@ -45,7 +45,7 @@
       "title": "【AIガチ勢がやってる】Codexの便利ワザ7選",
       "currentViews": 1050,
       "publishedAt": "2026-11-09T11:57:24Z",
-      "publishedText": "3週間前",
+      "publishedText": "4週間前",
       "durationSeconds": 830
     },
     {
@@ -79,7 +79,7 @@
       "channel": "yuruyuru",
       "videoId": "xTfmb6-cprs",
       "title": "【知らなきゃ損】Claude CodeやCodexが最大化するフォルダ設計方法",
-      "currentViews": 272,
+      "currentViews": 274,
       "publishedAt": "2026-10-22T10:00:08Z",
       "publishedText": "1か月前",
       "durationSeconds": 1013
@@ -142,7 +142,7 @@
       "channel": "yuruyuru",
       "videoId": "bSiHTimHr8I",
       "title": "【9割が知らない】Codexの超便利機能7選",
-      "currentViews": 10677,
+      "currentViews": 10678,
       "publishedAt": "2026-09-06T10:33:50Z",
       "publishedText": "3か月前",
       "durationSeconds": 918
@@ -160,7 +160,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37778,
+      "currentViews": 37781,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "3か月前",
       "durationSeconds": 969
@@ -196,7 +196,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 12126,
+      "currentViews": 12170,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "4か月前",
       "durationSeconds": 1237
@@ -205,7 +205,7 @@
       "channel": "yuruyuru",
       "videoId": "0i2ZdKe7PKY",
       "title": "【最新版】AIガチ勢が厳選した、課金すべきAI TOP3 ChatGPTは時代遅れ...？",
-      "currentViews": 1043,
+      "currentViews": 1044,
       "publishedAt": "2026-07-23T10:00:17Z",
       "publishedText": "4か月前",
       "durationSeconds": 901
@@ -214,7 +214,7 @@
       "channel": "yuruyuru",
       "videoId": "ZcwZhJRDZcA",
       "title": "【最新版】CodexをAPIコスト7割削減しながら限界まで働かせる方法",
-      "currentViews": 3706,
+      "currentViews": 3710,
       "publishedAt": "2026-07-18T10:00:31Z",
       "publishedText": "4か月前",
       "durationSeconds": 1125
@@ -241,16 +241,16 @@
       "channel": "yuruyuru",
       "videoId": "9z3P90deMBI",
       "title": "【最新版】初心者でもわかるCodexの使い方徹底解説",
-      "currentViews": 747,
+      "currentViews": 748,
       "publishedAt": "2026-07-10T07:32:22Z",
-      "publishedText": "4か月前",
+      "publishedText": "5か月前",
       "durationSeconds": 1045
     },
     {
       "channel": "yuruyuru",
       "videoId": "MZOtIDFBYQY",
       "title": "【最新版！】Claude Code完全入門マニュアル",
-      "currentViews": 641,
+      "currentViews": 646,
       "publishedAt": "2026-07-05T10:00:23Z",
       "publishedText": "5か月前",
       "durationSeconds": 1250
@@ -314,8 +314,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 359,
-      "activeFriends": 306,
+      "totalFriends": 369,
+      "activeFriends": 315,
       "channels": [
         "yuruyuru"
       ],
@@ -350,13 +350,13 @@
     {
       "id": "line-7cd62c8408d4",
       "name": "AI×一人起業【YouTube統合】",
-      "totalFriends": 67,
-      "activeFriends": 55,
+      "totalFriends": 68,
+      "activeFriends": 56,
       "channels": [
         "yuruyuru"
       ],
       "status": "connected",
-      "youtubeLeads": 52,
+      "youtubeLeads": 53,
       "firstYoutubeLeadDate": "2026-07-31"
     },
     {
@@ -1412,6 +1412,13 @@
       "channel": "yuruyuru",
       "videoId": "9z3P90deMBI",
       "line": "line-782007577b68",
+      "leads": 1
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "yuruyuru",
+      "videoId": "hmjIPVylvlw",
+      "line": "line-7cd62c8408d4",
       "leads": 1
     }
   ],
@@ -3742,7 +3749,7 @@
       "date": "2026-12-07",
       "channel": "yuruyuru",
       "subscribers": 806,
-      "views": 86796
+      "views": 86857
     },
     {
       "date": "2026-12-07",
@@ -18471,7 +18478,7 @@
     {
       "date": "2026-12-07",
       "videoId": "xTfmb6-cprs",
-      "views": 272
+      "views": 274
     },
     {
       "date": "2026-12-07",
@@ -18506,7 +18513,7 @@
     {
       "date": "2026-12-07",
       "videoId": "bSiHTimHr8I",
-      "views": 10677
+      "views": 10678
     },
     {
       "date": "2026-12-07",
@@ -18516,7 +18523,7 @@
     {
       "date": "2026-12-07",
       "videoId": "YjugyzWIZYk",
-      "views": 37778
+      "views": 37781
     },
     {
       "date": "2026-12-07",
@@ -18536,17 +18543,17 @@
     {
       "date": "2026-12-07",
       "videoId": "hmjIPVylvlw",
-      "views": 12126
+      "views": 12170
     },
     {
       "date": "2026-12-07",
       "videoId": "0i2ZdKe7PKY",
-      "views": 1043
+      "views": 1044
     },
     {
       "date": "2026-12-07",
       "videoId": "ZcwZhJRDZcA",
-      "views": 3706
+      "views": 3710
     },
     {
       "date": "2026-12-07",
@@ -18561,12 +18568,12 @@
     {
       "date": "2026-12-07",
       "videoId": "9z3P90deMBI",
-      "views": 747
+      "views": 748
     },
     {
       "date": "2026-12-07",
       "videoId": "MZOtIDFBYQY",
-      "views": 641
+      "views": 646
     },
     {
       "date": "2026-12-07",
@@ -22383,8 +22390,8 @@
     {
       "date": "2026-12-07",
       "line": "line-cdae7ae9a459",
-      "totalFriends": 359,
-      "activeFriends": 306
+      "totalFriends": 369,
+      "activeFriends": 315
     },
     {
       "date": "2026-12-07",
@@ -22401,8 +22408,8 @@
     {
       "date": "2026-12-07",
       "line": "line-7cd62c8408d4",
-      "totalFriends": 67,
-      "activeFriends": 55
+      "totalFriends": 68,
+      "activeFriends": 56
     },
     {
       "date": "2026-12-07",
