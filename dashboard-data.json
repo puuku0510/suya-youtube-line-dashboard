@@ -1,12 +1,12 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-07T12:28:36.892Z",
-    "youtubeSnapshotAt": "2026-12-07T12:28:36.892Z",
+    "lastSync": "2026-12-08T04:00:59.145Z",
+    "youtubeSnapshotAt": "2026-12-08T04:00:59.145Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 67,
-    "youtubeTrackingCount": 21,
+    "youtubeTrackingCount": 29,
     "notice": "YouTube概要欄の登録用リンクとUTAGEを照合し、YouTube由来だけを表示しています。公式LINEの有効友だち数は、ブロック・配信除外を除いた現在値です。"
   },
   "channels": [
@@ -15,8 +15,8 @@
       "name": "ゆるAI",
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
-      "subscribers": 806,
-      "currentViews": 86857,
+      "subscribers": 808,
+      "currentViews": 86904,
       "status": "active"
     },
     {
@@ -24,9 +24,9 @@
       "name": "ゆっくりAI副業",
       "handle": "@yuttukuriAIhukugyou",
       "channelId": "UCcv-5yPFRjlGOyMLuIsvOIA",
-      "subscribers": 546,
-      "currentViews": 7322,
-      "status": "unavailable"
+      "subscribers": 545,
+      "currentViews": 7407,
+      "status": "active"
     },
     {
       "id": "manimani",
@@ -79,7 +79,7 @@
       "channel": "yuruyuru",
       "videoId": "xTfmb6-cprs",
       "title": "【知らなきゃ損】Claude CodeやCodexが最大化するフォルダ設計方法",
-      "currentViews": 274,
+      "currentViews": 275,
       "publishedAt": "2026-10-22T10:00:08Z",
       "publishedText": "1か月前",
       "durationSeconds": 1013
@@ -106,7 +106,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 819,
+      "currentViews": 820,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "2か月前",
       "durationSeconds": 937
@@ -160,7 +160,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37781,
+      "currentViews": 37783,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "3か月前",
       "durationSeconds": 969
@@ -187,16 +187,16 @@
       "channel": "yukkuri",
       "videoId": "68R-bUGBs5s",
       "title": "【最新版】CodexのAPIコストを7割カットして限界までコキ使う方法",
-      "currentViews": 45,
+      "currentViews": 56,
       "publishedAt": "2026-08-02T10:00:21Z",
-      "publishedText": "3日前",
+      "publishedText": "4か月前",
       "durationSeconds": 890
     },
     {
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 12170,
+      "currentViews": 12208,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "4か月前",
       "durationSeconds": 1237
@@ -205,7 +205,7 @@
       "channel": "yuruyuru",
       "videoId": "0i2ZdKe7PKY",
       "title": "【最新版】AIガチ勢が厳選した、課金すべきAI TOP3 ChatGPTは時代遅れ...？",
-      "currentViews": 1044,
+      "currentViews": 1048,
       "publishedAt": "2026-07-23T10:00:17Z",
       "publishedText": "4か月前",
       "durationSeconds": 901
@@ -214,7 +214,7 @@
       "channel": "yuruyuru",
       "videoId": "ZcwZhJRDZcA",
       "title": "【最新版】CodexをAPIコスト7割削減しながら限界まで働かせる方法",
-      "currentViews": 3710,
+      "currentViews": 3711,
       "publishedAt": "2026-07-18T10:00:31Z",
       "publishedText": "4か月前",
       "durationSeconds": 1125
@@ -232,9 +232,9 @@
       "channel": "yukkuri",
       "videoId": "1b_qRGocOmU",
       "title": "【最新版】初心者でもわかるCodexの使い方徹底解説",
-      "currentViews": 3986,
+      "currentViews": 4048,
       "publishedAt": "2026-07-16T10:00:31Z",
-      "publishedText": "2週間前",
+      "publishedText": "4か月前",
       "durationSeconds": 1103
     },
     {
@@ -259,9 +259,9 @@
       "channel": "yukkuri",
       "videoId": "x7Q0qvvmwT8",
       "title": "【Claude Code】動画編集を完全自動化 5時間かかった動画編集が『テロップ入れて』の一言で終わる!?",
-      "currentViews": 1790,
+      "currentViews": 1795,
       "publishedAt": "2026-05-30T10:00:11Z",
-      "publishedText": "2か月前",
+      "publishedText": "6か月前",
       "durationSeconds": 1118
     },
     {
@@ -270,25 +270,25 @@
       "title": "【楽したい人向け】世界1番カンタンなClaude Codeの始め方",
       "currentViews": 166,
       "publishedAt": "2026-05-12T10:00:40Z",
-      "publishedText": "2か月前",
+      "publishedText": "6か月前",
       "durationSeconds": 1096
     },
     {
       "channel": "yukkuri",
       "videoId": "nRt-lwDoP_E",
       "title": "【2026年最新版】AIを活用して完璧なYouTube台本を爆速で作る方法を徹底解説！【Antigravity×NotebookLM】",
-      "currentViews": 188,
+      "currentViews": 191,
       "publishedAt": "2026-04-28T10:30:26Z",
-      "publishedText": "3か月前",
+      "publishedText": "7か月前",
       "durationSeconds": 904
     },
     {
       "channel": "yukkuri",
       "videoId": "t8ISg0HYlzA",
       "title": "【収益化停止】知らないと一生収益化停止に⁉︎収益化停止祭りの真実と新たな抜け道とは",
-      "currentViews": 695,
+      "currentViews": 699,
       "publishedAt": "2026-04-21T10:13:00Z",
-      "publishedText": "3か月前",
+      "publishedText": "7か月前",
       "durationSeconds": 1060
     },
     {
@@ -297,7 +297,7 @@
       "title": "【神AI × 神AI 】まだ自力で作ってるの⁉︎Googleの『NotebookLM』のスライド作成術がヤバすぎる【全人類必見】",
       "currentViews": 85,
       "publishedAt": "2026-04-18T10:01:04Z",
-      "publishedText": "3か月前",
+      "publishedText": "7か月前",
       "durationSeconds": 1042
     },
     {
@@ -306,7 +306,7 @@
       "title": "YouTubeを始める前にやっておくこと【ゆっくり実況】",
       "currentViews": 367,
       "publishedAt": "2026-04-12T11:12:01Z",
-      "publishedText": "3か月前",
+      "publishedText": "7か月前",
       "durationSeconds": 693
     }
   ],
@@ -314,8 +314,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 369,
-      "activeFriends": 315,
+      "totalFriends": 373,
+      "activeFriends": 317,
       "channels": [
         "yuruyuru"
       ],
@@ -338,13 +338,13 @@
     {
       "id": "line-782007577b68",
       "name": "ゆるAI",
-      "totalFriends": 128,
-      "activeFriends": 86,
+      "totalFriends": 129,
+      "activeFriends": 87,
       "channels": [
         "yuruyuru"
       ],
       "status": "connected",
-      "youtubeLeads": 124,
+      "youtubeLeads": 125,
       "firstYoutubeLeadDate": "2026-07-06"
     },
     {
@@ -358,6 +358,18 @@
       "status": "connected",
       "youtubeLeads": 53,
       "firstYoutubeLeadDate": "2026-07-31"
+    },
+    {
+      "id": "line-afa637d047af",
+      "name": "すやメディアスクール",
+      "totalFriends": 60,
+      "activeFriends": 52,
+      "channels": [
+        "yukkuri"
+      ],
+      "status": "connected",
+      "youtubeLeads": 41,
+      "firstYoutubeLeadDate": "2026-06-04"
     },
     {
       "id": "line-009799457bc7",
@@ -386,10 +398,108 @@
   ],
   "records": [
     {
+      "date": "2026-06-04",
+      "channel": "yukkuri",
+      "videoId": "PkACpVlSvmA",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-05",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-14",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-20",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-24",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-25",
+      "channel": "yukkuri",
+      "videoId": "PkACpVlSvmA",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-28",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
       "date": "2026-06-29",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
+      "leads": 1
+    },
+    {
+      "date": "2026-06-29",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 2
+    },
+    {
+      "date": "2026-06-30",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 2
+    },
+    {
+      "date": "2026-07-01",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-02",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-03",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 3
+    },
+    {
+      "date": "2026-07-04",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 3
+    },
+    {
+      "date": "2026-07-05",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
       "leads": 1
     },
     {
@@ -400,10 +510,45 @@
       "leads": 1
     },
     {
+      "date": "2026-07-06",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 3
+    },
+    {
+      "date": "2026-07-07",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 6
+    },
+    {
       "date": "2026-07-08",
       "channel": "yuruyuru",
       "videoId": "9z3P90deMBI",
       "line": "line-782007577b68",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-08",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-09",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-10",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
       "leads": 1
     },
     {
@@ -414,10 +559,52 @@
       "leads": 1
     },
     {
+      "date": "2026-07-11",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-12",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-13",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-15",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
+      "date": "2026-07-16",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
+    },
+    {
       "date": "2026-07-18",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
+      "leads": 2
+    },
+    {
+      "date": "2026-07-18",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
       "leads": 2
     },
     {
@@ -437,9 +624,16 @@
     {
       "date": "2026-07-19",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 2
+    },
+    {
+      "date": "2026-07-19",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
+      "leads": 1
     },
     {
       "date": "2026-07-20",
@@ -458,7 +652,7 @@
     {
       "date": "2026-07-20",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 2
     },
@@ -479,7 +673,7 @@
     {
       "date": "2026-07-21",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 9
     },
@@ -507,7 +701,7 @@
     {
       "date": "2026-07-23",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 2
     },
@@ -528,7 +722,7 @@
     {
       "date": "2026-07-24",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 3
     },
@@ -570,7 +764,7 @@
     {
       "date": "2026-07-29",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 1
     },
@@ -642,6 +836,13 @@
       "channel": "yuruyuru",
       "videoId": "9z3P90deMBI",
       "line": "line-782007577b68",
+      "leads": 1
+    },
+    {
+      "date": "2026-08-03",
+      "channel": "yukkuri",
+      "videoId": "x7Q0qvvmwT8",
+      "line": "line-afa637d047af",
       "leads": 1
     },
     {
@@ -724,7 +925,7 @@
     {
       "date": "2026-08-06",
       "channel": "yukkuri",
-      "videoId": null,
+      "videoId": "1b_qRGocOmU",
       "line": "line-2feecc2495f7",
       "leads": 1
     },
@@ -1419,6 +1620,13 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "line": "line-7cd62c8408d4",
+      "leads": 1
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "yuruyuru",
+      "videoId": "9z3P90deMBI",
+      "line": "line-782007577b68",
       "leads": 1
     }
   ],
@@ -3759,6 +3967,24 @@
     },
     {
       "date": "2026-12-07",
+      "channel": "manimani",
+      "subscribers": 2,
+      "views": 9
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "yuruyuru",
+      "subscribers": 808,
+      "views": 86904
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "yukkuri",
+      "subscribers": 545,
+      "views": 7407
+    },
+    {
+      "date": "2026-12-08",
       "channel": "manimani",
       "subscribers": 2,
       "views": 9
@@ -18604,6 +18830,156 @@
       "date": "2026-12-07",
       "videoId": "Oi9KnlR0E5k",
       "views": 367
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "IBgTBNqGZxY",
+      "views": 1050
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "6TmZJOA6f1I",
+      "views": 536
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "lDZIJljbKuo",
+      "views": 590
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "e1wVeHDJnQc",
+      "views": 189
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "xTfmb6-cprs",
+      "views": 275
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "xwBLGwRUkeo",
+      "views": 290
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "aJpIiQz2Edk",
+      "views": 1066
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "LmUq5zCX-EU",
+      "views": 820
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "RSuYWyyB-0U",
+      "views": 3066
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "96M_YH3yCRU",
+      "views": 1929
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "qLw7Xqv4vvM",
+      "views": 2787
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "bSiHTimHr8I",
+      "views": 10678
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "gqkHs7WpeUQ",
+      "views": 5015
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "YjugyzWIZYk",
+      "views": 37783
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "98se0y1flLo",
+      "views": 1536
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "WRjN6UeNtcE",
+      "views": 933
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "68R-bUGBs5s",
+      "views": 56
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "hmjIPVylvlw",
+      "views": 12208
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "0i2ZdKe7PKY",
+      "views": 1048
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "ZcwZhJRDZcA",
+      "views": 3711
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "XB8D06toYZ8",
+      "views": 9
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "1b_qRGocOmU",
+      "views": 4048
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "9z3P90deMBI",
+      "views": 748
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "MZOtIDFBYQY",
+      "views": 646
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "x7Q0qvvmwT8",
+      "views": 1795
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "PkACpVlSvmA",
+      "views": 166
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "nRt-lwDoP_E",
+      "views": 191
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "t8ISg0HYlzA",
+      "views": 699
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "fVrw_p75IXc",
+      "views": 85
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "Oi9KnlR0E5k",
+      "views": 367
     }
   ],
   "lineHistory": [
@@ -22419,6 +22795,48 @@
     },
     {
       "date": "2026-12-07",
+      "line": "line-2feecc2495f7",
+      "totalFriends": 24,
+      "activeFriends": 21
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-cdae7ae9a459",
+      "totalFriends": 373,
+      "activeFriends": 317
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-a0ce3f122eec",
+      "totalFriends": 203,
+      "activeFriends": 148
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-782007577b68",
+      "totalFriends": 129,
+      "activeFriends": 87
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-7cd62c8408d4",
+      "totalFriends": 68,
+      "activeFriends": 56
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-afa637d047af",
+      "totalFriends": 60,
+      "activeFriends": 52
+    },
+    {
+      "date": "2026-12-08",
+      "line": "line-009799457bc7",
+      "totalFriends": 46,
+      "activeFriends": 32
+    },
+    {
+      "date": "2026-12-08",
       "line": "line-2feecc2495f7",
       "totalFriends": 24,
       "activeFriends": 21
