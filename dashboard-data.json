@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-27T19:25:50.027Z",
-    "youtubeSnapshotAt": "2026-12-27T19:25:50.027Z",
+    "lastSync": "2026-12-28T10:43:58.638Z",
+    "youtubeSnapshotAt": "2026-12-28T10:43:58.638Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 68,
@@ -16,7 +16,7 @@
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
       "subscribers": 813,
-      "currentViews": 88501,
+      "currentViews": 88539,
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "handle": "@yuttukuriAIhukugyou",
       "channelId": "UCcv-5yPFRjlGOyMLuIsvOIA",
       "subscribers": 558,
-      "currentViews": 24011,
+      "currentViews": 24028,
       "status": "active"
     },
     {
@@ -52,7 +52,7 @@
       "channel": "yukkuri",
       "videoId": "v8U7_9dDX_k",
       "title": "AIに元手1万6千円で起業を丸投げしたら、本当に稼げるのか？【ゆっくり解説】",
-      "currentViews": 61,
+      "currentViews": 62,
       "publishedAt": "2026-12-19T10:38:30Z",
       "publishedText": "1週間前",
       "durationSeconds": 761
@@ -88,7 +88,7 @@
       "channel": "yukkuri",
       "videoId": "_YiWajY8eDQ",
       "title": "OpenAIは、なぜ\"使われるほど\"お金が足りなくなるのか？",
-      "currentViews": 5841,
+      "currentViews": 5843,
       "publishedAt": "2026-12-15T10:00:33Z",
       "publishedText": "1週間前",
       "durationSeconds": 797
@@ -97,7 +97,7 @@
       "channel": "yukkuri",
       "videoId": "Bl-Ju6CatTM",
       "title": "最新AI7体に\"本物の口座\"を渡して、稼げと指示したら",
-      "currentViews": 7239,
+      "currentViews": 7252,
       "publishedAt": "2026-12-11T10:59:22Z",
       "publishedText": "2週間前",
       "durationSeconds": 689
@@ -142,7 +142,7 @@
       "channel": "yuruyuru",
       "videoId": "xTfmb6-cprs",
       "title": "【知らなきゃ損】Claude CodeやCodexが最大化するフォルダ設計方法",
-      "currentViews": 341,
+      "currentViews": 343,
       "publishedAt": "2026-10-22T10:00:08Z",
       "publishedText": "2か月前",
       "durationSeconds": 1013
@@ -169,7 +169,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 885,
+      "currentViews": 886,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "2か月前",
       "durationSeconds": 937
@@ -178,7 +178,7 @@
       "channel": "yuruyuru",
       "videoId": "RSuYWyyB-0U",
       "title": "AIを使うなら知っておきたい！GitHubで人生を丸ごと管理する方法",
-      "currentViews": 3067,
+      "currentViews": 3068,
       "publishedAt": "2026-09-30T10:00:09Z",
       "publishedText": "2か月前",
       "durationSeconds": 1078
@@ -223,7 +223,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37897,
+      "currentViews": 37900,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "4か月前",
       "durationSeconds": 969
@@ -250,7 +250,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 13438,
+      "currentViews": 13468,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "5か月前",
       "durationSeconds": 1237
@@ -304,7 +304,7 @@
       "channel": "yuruyuru",
       "videoId": "MZOtIDFBYQY",
       "title": "【最新版！】Claude Code完全入門マニュアル",
-      "currentViews": 710,
+      "currentViews": 711,
       "publishedAt": "2026-07-05T10:00:23Z",
       "publishedText": "5か月前",
       "durationSeconds": 1250
@@ -313,7 +313,7 @@
       "channel": "yukkuri",
       "videoId": "x7Q0qvvmwT8",
       "title": "【Claude Code】動画編集を完全自動化 5時間かかった動画編集が『テロップ入れて』の一言で終わる!?",
-      "currentViews": 1812,
+      "currentViews": 1813,
       "publishedAt": "2026-05-30T10:00:11Z",
       "publishedText": "7か月前",
       "durationSeconds": 1118
@@ -368,8 +368,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 545,
-      "activeFriends": 444,
+      "totalFriends": 548,
+      "activeFriends": 446,
       "channels": [
         "yukkuri",
         "yuruyuru"
@@ -381,8 +381,8 @@
     {
       "id": "line-a0ce3f122eec",
       "name": "直セミナーファネル",
-      "totalFriends": 204,
-      "activeFriends": 146,
+      "totalFriends": 205,
+      "activeFriends": 147,
       "channels": [
         "yuruyuru"
       ],
@@ -4446,13 +4446,13 @@
       "date": "2026-12-28",
       "channel": "yuruyuru",
       "subscribers": 813,
-      "views": 88501
+      "views": 88539
     },
     {
       "date": "2026-12-28",
       "channel": "yukkuri",
       "subscribers": 558,
-      "views": 24011
+      "views": 24028
     },
     {
       "date": "2026-12-28",
@@ -22580,7 +22580,7 @@
     {
       "date": "2026-12-28",
       "videoId": "v8U7_9dDX_k",
-      "views": 61
+      "views": 62
     },
     {
       "date": "2026-12-28",
@@ -22600,12 +22600,12 @@
     {
       "date": "2026-12-28",
       "videoId": "_YiWajY8eDQ",
-      "views": 5841
+      "views": 5843
     },
     {
       "date": "2026-12-28",
       "videoId": "Bl-Ju6CatTM",
-      "views": 7239
+      "views": 7252
     },
     {
       "date": "2026-12-28",
@@ -22630,7 +22630,7 @@
     {
       "date": "2026-12-28",
       "videoId": "xTfmb6-cprs",
-      "views": 341
+      "views": 343
     },
     {
       "date": "2026-12-28",
@@ -22645,12 +22645,12 @@
     {
       "date": "2026-12-28",
       "videoId": "LmUq5zCX-EU",
-      "views": 885
+      "views": 886
     },
     {
       "date": "2026-12-28",
       "videoId": "RSuYWyyB-0U",
-      "views": 3067
+      "views": 3068
     },
     {
       "date": "2026-12-28",
@@ -22675,7 +22675,7 @@
     {
       "date": "2026-12-28",
       "videoId": "YjugyzWIZYk",
-      "views": 37897
+      "views": 37900
     },
     {
       "date": "2026-12-28",
@@ -22690,7 +22690,7 @@
     {
       "date": "2026-12-28",
       "videoId": "hmjIPVylvlw",
-      "views": 13438
+      "views": 13468
     },
     {
       "date": "2026-12-28",
@@ -22720,12 +22720,12 @@
     {
       "date": "2026-12-28",
       "videoId": "MZOtIDFBYQY",
-      "views": 710
+      "views": 711
     },
     {
       "date": "2026-12-28",
       "videoId": "x7Q0qvvmwT8",
-      "views": 1812
+      "views": 1813
     },
     {
       "date": "2026-12-28",
@@ -27413,14 +27413,14 @@
     {
       "date": "2026-12-28",
       "line": "line-cdae7ae9a459",
-      "totalFriends": 545,
-      "activeFriends": 444
+      "totalFriends": 548,
+      "activeFriends": 446
     },
     {
       "date": "2026-12-28",
       "line": "line-a0ce3f122eec",
-      "totalFriends": 204,
-      "activeFriends": 146
+      "totalFriends": 205,
+      "activeFriends": 147
     },
     {
       "date": "2026-12-28",
