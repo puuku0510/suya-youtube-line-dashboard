@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-29T10:22:23.690Z",
-    "youtubeSnapshotAt": "2026-12-29T10:22:23.690Z",
+    "lastSync": "2026-12-29T21:47:48.420Z",
+    "youtubeSnapshotAt": "2026-12-29T21:47:48.420Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 68,
@@ -15,8 +15,8 @@
       "name": "ゆるAI",
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
-      "subscribers": 813,
-      "currentViews": 88587,
+      "subscribers": 814,
+      "currentViews": 88628,
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "handle": "@yuttukuriAIhukugyou",
       "channelId": "UCcv-5yPFRjlGOyMLuIsvOIA",
       "subscribers": 558,
-      "currentViews": 24041,
+      "currentViews": 24043,
       "status": "active"
     },
     {
@@ -70,7 +70,7 @@
       "channel": "yukkuri",
       "videoId": "5Yhi5jddGb8",
       "title": "ChatGPTは1億人払っても大赤字",
-      "currentViews": 1976,
+      "currentViews": 1977,
       "publishedAt": "2026-12-17T10:30:37Z",
       "publishedText": "1週間前",
       "durationSeconds": 78
@@ -142,7 +142,7 @@
       "channel": "yuruyuru",
       "videoId": "xTfmb6-cprs",
       "title": "【知らなきゃ損】Claude CodeやCodexが最大化するフォルダ設計方法",
-      "currentViews": 344,
+      "currentViews": 345,
       "publishedAt": "2026-10-22T10:00:08Z",
       "publishedText": "2か月前",
       "durationSeconds": 1013
@@ -178,7 +178,7 @@
       "channel": "yuruyuru",
       "videoId": "RSuYWyyB-0U",
       "title": "AIを使うなら知っておきたい！GitHubで人生を丸ごと管理する方法",
-      "currentViews": 3068,
+      "currentViews": 3069,
       "publishedAt": "2026-09-30T10:00:09Z",
       "publishedText": "3か月前",
       "durationSeconds": 1078
@@ -223,7 +223,7 @@
       "channel": "yuruyuru",
       "videoId": "YjugyzWIZYk",
       "title": "9割が間違ってるClaude Codeの使い方!?Anthropic公式講座200本受けてみた",
-      "currentViews": 37905,
+      "currentViews": 37911,
       "publishedAt": "2026-08-24T10:00:35Z",
       "publishedText": "4か月前",
       "durationSeconds": 969
@@ -250,7 +250,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 13502,
+      "currentViews": 13535,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "5か月前",
       "durationSeconds": 1237
@@ -313,7 +313,7 @@
       "channel": "yukkuri",
       "videoId": "x7Q0qvvmwT8",
       "title": "【Claude Code】動画編集を完全自動化 5時間かかった動画編集が『テロップ入れて』の一言で終わる!?",
-      "currentViews": 1814,
+      "currentViews": 1815,
       "publishedAt": "2026-05-30T10:00:11Z",
       "publishedText": "7か月前",
       "durationSeconds": 1118
@@ -368,8 +368,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 559,
-      "activeFriends": 456,
+      "totalFriends": 563,
+      "activeFriends": 458,
       "channels": [
         "yukkuri",
         "yuruyuru"
@@ -4474,6 +4474,24 @@
     },
     {
       "date": "2026-12-29",
+      "channel": "manimani",
+      "subscribers": 2,
+      "views": 9
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "yuruyuru",
+      "subscribers": 814,
+      "views": 88628
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "yukkuri",
+      "subscribers": 558,
+      "views": 24043
+    },
+    {
+      "date": "2026-12-30",
       "channel": "manimani",
       "subscribers": 2,
       "views": 9
@@ -22949,6 +22967,186 @@
       "date": "2026-12-29",
       "videoId": "Oi9KnlR0E5k",
       "views": 369
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "VWZVEFkmfIk",
+      "views": 89
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "v8U7_9dDX_k",
+      "views": 63
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "fYLVG3Gl-5I",
+      "views": 1325
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "5Yhi5jddGb8",
+      "views": 1977
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "qeZArowqcto",
+      "views": 80
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "_YiWajY8eDQ",
+      "views": 5844
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "Bl-Ju6CatTM",
+      "views": 7258
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "IBgTBNqGZxY",
+      "views": 1062
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "6TmZJOA6f1I",
+      "views": 544
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "lDZIJljbKuo",
+      "views": 592
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "e1wVeHDJnQc",
+      "views": 190
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "xTfmb6-cprs",
+      "views": 345
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "xwBLGwRUkeo",
+      "views": 295
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "aJpIiQz2Edk",
+      "views": 1068
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "LmUq5zCX-EU",
+      "views": 888
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "RSuYWyyB-0U",
+      "views": 3069
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "96M_YH3yCRU",
+      "views": 1930
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "qLw7Xqv4vvM",
+      "views": 2793
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "bSiHTimHr8I",
+      "views": 10683
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "gqkHs7WpeUQ",
+      "views": 5018
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "YjugyzWIZYk",
+      "views": 37911
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "98se0y1flLo",
+      "views": 1536
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "WRjN6UeNtcE",
+      "views": 934
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "hmjIPVylvlw",
+      "views": 13535
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "0i2ZdKe7PKY",
+      "views": 1058
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "ZcwZhJRDZcA",
+      "views": 3712
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "XB8D06toYZ8",
+      "views": 9
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "1b_qRGocOmU",
+      "views": 4066
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "9z3P90deMBI",
+      "views": 751
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "MZOtIDFBYQY",
+      "views": 714
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "x7Q0qvvmwT8",
+      "views": 1815
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "PkACpVlSvmA",
+      "views": 169
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "nRt-lwDoP_E",
+      "views": 193
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "t8ISg0HYlzA",
+      "views": 710
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "fVrw_p75IXc",
+      "views": 85
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "Oi9KnlR0E5k",
+      "views": 369
     }
   ],
   "lineHistory": [
@@ -27688,6 +27886,48 @@
     },
     {
       "date": "2026-12-29",
+      "line": "line-2feecc2495f7",
+      "totalFriends": 24,
+      "activeFriends": 21
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-cdae7ae9a459",
+      "totalFriends": 563,
+      "activeFriends": 458
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-a0ce3f122eec",
+      "totalFriends": 205,
+      "activeFriends": 147
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-782007577b68",
+      "totalFriends": 132,
+      "activeFriends": 89
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-7cd62c8408d4",
+      "totalFriends": 70,
+      "activeFriends": 58
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-afa637d047af",
+      "totalFriends": 60,
+      "activeFriends": 52
+    },
+    {
+      "date": "2026-12-30",
+      "line": "line-009799457bc7",
+      "totalFriends": 46,
+      "activeFriends": 31
+    },
+    {
+      "date": "2026-12-30",
       "line": "line-2feecc2495f7",
       "totalFriends": 24,
       "activeFriends": 21
