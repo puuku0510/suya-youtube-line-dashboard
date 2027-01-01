@@ -1,8 +1,8 @@
 {
   "meta": {
     "mode": "live-api",
-    "lastSync": "2026-12-31T21:16:14.699Z",
-    "youtubeSnapshotAt": "2026-12-31T21:16:14.699Z",
+    "lastSync": "2027-01-01T10:36:39.108Z",
+    "youtubeSnapshotAt": "2027-01-01T10:36:39.108Z",
     "timezone": "Asia/Tokyo",
     "youtubeHistoryScope": "public-videos-over-60s-v1",
     "utageAccountCount": 68,
@@ -16,7 +16,7 @@
       "handle": "@yuruyuru-ai000",
       "channelId": "UCnY6D6uMLAlD65iHG87PYsQ",
       "subscribers": 815,
-      "currentViews": 88738,
+      "currentViews": 88772,
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "handle": "@yuttukuriAIhukugyou",
       "channelId": "UCcv-5yPFRjlGOyMLuIsvOIA",
       "subscribers": 558,
-      "currentViews": 24059,
+      "currentViews": 24062,
       "status": "active"
     },
     {
@@ -43,7 +43,7 @@
       "channel": "yukkuri",
       "videoId": "VWZVEFkmfIk",
       "title": "AIで作ったチラシが嫌われる今、なぜ個人には稼ぐチャンスなのか？",
-      "currentViews": 92,
+      "currentViews": 94,
       "publishedAt": "2026-12-20T10:21:08Z",
       "publishedText": "1週間前",
       "durationSeconds": 892
@@ -52,7 +52,7 @@
       "channel": "yukkuri",
       "videoId": "v8U7_9dDX_k",
       "title": "AIに元手1万6千円で起業を丸投げしたら、本当に稼げるのか？【ゆっくり解説】",
-      "currentViews": 65,
+      "currentViews": 66,
       "publishedAt": "2026-12-19T10:38:30Z",
       "publishedText": "1週間前",
       "durationSeconds": 761
@@ -106,7 +106,7 @@
       "channel": "yuruyuru",
       "videoId": "IBgTBNqGZxY",
       "title": "【AIガチ勢がやってる】Codexの便利ワザ7選",
-      "currentViews": 1065,
+      "currentViews": 1066,
       "publishedAt": "2026-11-09T11:57:24Z",
       "publishedText": "1か月前",
       "durationSeconds": 830
@@ -151,7 +151,7 @@
       "channel": "yuruyuru",
       "videoId": "xwBLGwRUkeo",
       "title": "【9割が知らない】Codexの神活用法5選",
-      "currentViews": 295,
+      "currentViews": 296,
       "publishedAt": "2026-10-16T10:00:32Z",
       "publishedText": "2か月前",
       "durationSeconds": 1002
@@ -169,7 +169,7 @@
       "channel": "yuruyuru",
       "videoId": "LmUq5zCX-EU",
       "title": "CodexにWebサイト作らせてみたら、2時間でできた",
-      "currentViews": 895,
+      "currentViews": 898,
       "publishedAt": "2026-10-05T10:00:10Z",
       "publishedText": "2か月前",
       "durationSeconds": 937
@@ -178,7 +178,7 @@
       "channel": "yuruyuru",
       "videoId": "RSuYWyyB-0U",
       "title": "AIを使うなら知っておきたい！GitHubで人生を丸ごと管理する方法",
-      "currentViews": 3071,
+      "currentViews": 3072,
       "publishedAt": "2026-09-30T10:00:09Z",
       "publishedText": "3か月前",
       "durationSeconds": 1078
@@ -241,7 +241,7 @@
       "channel": "yuruyuru",
       "videoId": "WRjN6UeNtcE",
       "title": "【最新版】今アツい稼げるAI副業5選 |Claude CodeやCodexを活用して時代に乗る方法",
-      "currentViews": 935,
+      "currentViews": 936,
       "publishedAt": "2026-08-03T10:35:54Z",
       "publishedText": "5か月前",
       "durationSeconds": 1185
@@ -250,7 +250,7 @@
       "channel": "yuruyuru",
       "videoId": "hmjIPVylvlw",
       "title": "Claude Codeで使える！Skills機能を世界一わかりやすく解説してみた",
-      "currentViews": 13609,
+      "currentViews": 13633,
       "publishedAt": "2026-07-30T10:00:05Z",
       "publishedText": "5か月前",
       "durationSeconds": 1237
@@ -259,7 +259,7 @@
       "channel": "yuruyuru",
       "videoId": "0i2ZdKe7PKY",
       "title": "【最新版】AIガチ勢が厳選した、課金すべきAI TOP3 ChatGPTは時代遅れ...？",
-      "currentViews": 1060,
+      "currentViews": 1063,
       "publishedAt": "2026-07-23T10:00:17Z",
       "publishedText": "5か月前",
       "durationSeconds": 901
@@ -306,7 +306,7 @@
       "title": "【最新版！】Claude Code完全入門マニュアル",
       "currentViews": 719,
       "publishedAt": "2026-07-05T10:00:23Z",
-      "publishedText": "5か月前",
+      "publishedText": "6か月前",
       "durationSeconds": 1250
     },
     {
@@ -368,8 +368,8 @@
     {
       "id": "line-cdae7ae9a459",
       "name": "AIでひとり起業（YouTube直VSL）",
-      "totalFriends": 576,
-      "activeFriends": 467,
+      "totalFriends": 579,
+      "activeFriends": 470,
       "channels": [
         "yukkuri",
         "yuruyuru"
@@ -4518,13 +4518,13 @@
       "date": "2027-01-01",
       "channel": "yuruyuru",
       "subscribers": 815,
-      "views": 88738
+      "views": 88772
     },
     {
       "date": "2027-01-01",
       "channel": "yukkuri",
       "subscribers": 558,
-      "views": 24059
+      "views": 24062
     },
     {
       "date": "2027-01-01",
@@ -23367,12 +23367,12 @@
     {
       "date": "2027-01-01",
       "videoId": "VWZVEFkmfIk",
-      "views": 92
+      "views": 94
     },
     {
       "date": "2027-01-01",
       "videoId": "v8U7_9dDX_k",
-      "views": 65
+      "views": 66
     },
     {
       "date": "2027-01-01",
@@ -23402,7 +23402,7 @@
     {
       "date": "2027-01-01",
       "videoId": "IBgTBNqGZxY",
-      "views": 1065
+      "views": 1066
     },
     {
       "date": "2027-01-01",
@@ -23427,7 +23427,7 @@
     {
       "date": "2027-01-01",
       "videoId": "xwBLGwRUkeo",
-      "views": 295
+      "views": 296
     },
     {
       "date": "2027-01-01",
@@ -23437,12 +23437,12 @@
     {
       "date": "2027-01-01",
       "videoId": "LmUq5zCX-EU",
-      "views": 895
+      "views": 898
     },
     {
       "date": "2027-01-01",
       "videoId": "RSuYWyyB-0U",
-      "views": 3071
+      "views": 3072
     },
     {
       "date": "2027-01-01",
@@ -23477,17 +23477,17 @@
     {
       "date": "2027-01-01",
       "videoId": "WRjN6UeNtcE",
-      "views": 935
+      "views": 936
     },
     {
       "date": "2027-01-01",
       "videoId": "hmjIPVylvlw",
-      "views": 13609
+      "views": 13633
     },
     {
       "date": "2027-01-01",
       "videoId": "0i2ZdKe7PKY",
-      "views": 1060
+      "views": 1063
     },
     {
       "date": "2027-01-01",
@@ -28373,8 +28373,8 @@
     {
       "date": "2027-01-01",
       "line": "line-cdae7ae9a459",
-      "totalFriends": 576,
-      "activeFriends": 467
+      "totalFriends": 579,
+      "activeFriends": 470
     },
     {
       "date": "2027-01-01",
